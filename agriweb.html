@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenField Agri Pvt. Ltd.</title>
+  <meta name="description" content="GreenField — sustainable agri solutions: farm-to-market, consulting, produce & equipment."/>
+  <style>
+    /* =========  Variables & base ========= */
+    :root{
+      --brand-green: #2f7a3e;
+      --accent: #bfa34a;
+      --earth: #7a5a3c;
+      --muted: #6b7a6b;
+      --bg: #fcfdf9;
+      --card: #ffffff;
+      --radius: 14px;
+      --max-width: 1100px;
+      --shadow: 0 6px 22px rgba(18,30,20,0.08);
+      --gap: 1.25rem;
+      --nav-height: 68px;
+      --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:var(--font-sans);
+      background:linear-gradient(180deg,var(--bg),#f6fbf5);
+      color:#16321f;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    .wrap{max-width:var(--max-width);margin:0 auto;padding:1rem;}
+    header{position:sticky;top:0;z-index:60;background:rgba(252,253,249,0.85);backdrop-filter: blur(4px);box-shadow:0 1px 0 rgba(0,0,0,0.03);}
+    .nav{height:var(--nav-height);display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 1rem;}
+    .brand{display:flex;align-items:center;gap:.6rem;font-weight:700}
+    .brand .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--brand-green),#1b5b2a);display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:18px;box-shadow:var(--shadow)}
+    nav ul{list-style:none;display:flex;gap:1rem;margin:0;padding:0;align-items:center}
+    nav a{color:inherit;text-decoration:none;padding:.45rem .6rem;border-radius:8px;font-weight:600}
+    nav a:hover{background:rgba(47,122,62,0.06)}
+    .cta{background:var(--brand-green);color:#fff;padding:.65rem .9rem;border-radius:10px;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(47,122,62,0.12)}
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:2rem;align-items:center;padding:2.25rem 0}
+    .hero-left h1{font-size:2.1rem;margin:0 0 .6rem}
+    .lead{color:var(--muted);margin-bottom:1rem}
+    .features{display:flex;gap:.6rem;flex-wrap:wrap}
+    .feature{background:var(--card);padding:.6rem .75rem;border-radius:10px;box-shadow:var(--shadow);font-weight:600;font-size:.95rem}
+    .hero-right{background:url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=800&auto=format&fit=crop&sat=-30') center/cover no-repeat;border-radius:18px;min-height:260px;box-shadow:var(--shadow)}
+    /* cards grid */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+    .card{background:var(--card);padding:1rem;border-radius:12px;box-shadow:var(--shadow)}
+    .card h3{margin:.25rem 0 .6rem}
+    /* gallery */
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin-top:.85rem}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:10px}
+    /* contact */
+    .contact{display:grid;grid-template-columns:1fr 360px;gap:1rem;align-items:start;margin-top:1.25rem}
+    form{background:var(--card);padding:1rem;border-radius:12px;box-shadow:var(--shadow)}
+    label{display:block;font-size:.85rem;margin:.45rem 0 .25rem}
+    input,textarea,select{width:100%;padding:.6rem;border-radius:8px;border:1px solid #e6eee0;font-size:.95rem;background:transparent}
+    button{display:inline-block;padding:.7rem 1rem;border-radius:10px;border:0;background:var(--accent);color:#1a1200;font-weight:700}
+    footer{margin-top:2rem;padding:1.25rem 0;color:var(--muted);font-size:.9rem}
+    /* responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;grid-auto-rows:auto}
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .gallery{grid-template-columns:repeat(3,1fr)}
+      .contact{grid-template-columns:1fr}
+    }
+    @media (max-width:520px){
+      nav ul{display:none}
+      .brand{gap:.4rem}
+      .grid{grid-template-columns:1fr}
+      .gallery img{height:90px}
+      .hero-left h1{font-size:1.55rem}
+    }
+    /* small utilities */
+    .muted{color:var(--muted)}
+    .small{font-size:.9rem}
+    .pill{padding:.35rem .6rem;border-radius:900px;background:rgba(47,122,62,0.06);display:inline-block;font-weight:700}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav" role="navigation" aria-label="Main navigation">
+      <div class="brand" aria-hidden="false">
+        <div class="logo">GF</div>
+        <div>
+          <div style="font-size:.95rem">GreenField</div>
+          <div class="small muted">Sustainable Agri Solutions</div>
+        </div>
+      </div>
+
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#contact" class="cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="home">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-left">
+        <h1 id="hero-title">From Seed to Market — sustainable farming for tomorrow</h1>
+        <p class="lead">We help farms modernize, supply fresh produce, and offer consulting in soil health, precision irrigation and supply-chain logistics.</p>
+        <div class="features" role="list">
+          <span class="feature" role="listitem">Organic & Certified</span>
+          <span class="feature" role="listitem">Precision Irrigation</span>
+          <span class="feature" role="listitem">Cold chain logistics</span>
+        </div>
+
+        <div class="grid" style="margin-top:1rem">
+          <article class="card" aria-labelledby="srv1">
+            <h3 id="srv1">Farm Consulting</h3>
+            <p class="small muted">Soil analysis, crop planning, and yield optimization.</p>
+          </article>
+          <article class="card" aria-labelledby="srv2">
+            <h3 id="srv2">Supply & Distribution</h3>
+            <p class="small muted">Local market channels, CSA boxes, B2B partnerships.</p>
+          </article>
+          <article class="card" aria-labelledby="srv3">
+            <h3 id="srv3">Agri Technology</h3>
+            <p class="small muted">Sensors, remote monitoring & data-driven decisions.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="hero-right" aria-hidden="true"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" style="margin-top:1.6rem">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">
+        <div style="flex:1;min-width:220px">
+          <h2>About GreenField</h2>
+          <p class="muted small">Founded in 2016, GreenField partners with small & medium farms to implement sustainable practices, improve yields, and connect produce to urban markets.</p>
+        </div>
+        <div style="min-width:220px">
+          <div class="pill">Serving 120+ farms</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS & GALLERY -->
+    <section id="products" style="margin-top:1.6rem">
+      <div style="display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px">
+          <h2>Products & Programs</h2>
+          <ul class="muted small">
+            <li>Fresh vegetables (Organic & conventional)</li>
+            <li>Seed & feed supply packages</li>
+            <li>Field sensors & advisory subscriptions</li>
+          </ul>
+        </div>
+
+        <div style="width:420px">
+          <h3 class="small muted">Farm Gallery</h3>
+          <div class="gallery" aria-hidden="false">
+            <img src="https://media.istockphoto.com/id/516180836/photo/green-rice-fild-with-evening-sky.jpg?s=612x612&w=0&k=20&c=ctpEGZYCM8-ST1YuJR99vcOInfOnIo4ghZolX18EK8Y=" alt="Field panorama">
+            <img src="https://media.istockphoto.com/id/870915532/photo/man-holding-crate-ob-fresh-vegetables.jpg?s=612x612&w=0&k=20&c=k2dXOI-wxUy7lX77Pm90vU6TJXmAAv5VtK60ZZHIyCA=" alt="Farm produce">
+            <img src="https://media.istockphoto.com/id/638155104/photo/water-sprinklers.jpg?s=612x612&w=0&k=20&c=uD2a0x8RWaDhPizGvvpNSzw5wi8zgAuArrxg166gXkQ=" alt="Irrigation system">
+            <img src="https://img.freepik.com/premium-photo/workers-work-field-harvesting-manual-labor-farming-agriculture-agro-industry_926199-2094884.jpg" alt="Workers harvesting">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG SNIPPET -->
+    <section id="news" style="margin-top:1.6rem">
+      <h2>From our blog</h2>
+      <div style="display:flex;gap:1rem;flex-wrap:wrap">
+        <article class="card" style="flex:1;min-width:220px">
+          <h3>How to reduce water use by 30%</h3>
+          <p class="small muted">Small changes in irrigation scheduling and mulching can have a big impact. (Read more…)</p>
+        </article>
+        <article class="card" style="flex:1;min-width:220px">
+          <h3>Getting premium prices for organic produce</h3>
+          <p class="small muted">Certification steps, packaging and direct-market tips for higher returns.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" style="margin-top:1.6rem">
+      <h2>Contact us</h2>
+      <div class="contact" role="region" aria-labelledby="contact">
+        <form aria-label="Contact form" onsubmit="event.preventDefault();alert('This is a demo form — plug in your backend or email provider.');">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="xyxyxyxyxy.com" required>
+
+          <label for="service">Interested in</label>
+          <select id="service" name="service">
+            <option>Farm consulting</option>
+            <option>Supply & distribution</option>
+            <option>Technology subscription</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Tell us about your farm..."></textarea>
+
+          <div style="margin-top:.8rem"><button type="submit">Send enquiry</button></div>
+        </form>
+
+        <aside style="padding:1rem;background:linear-gradient(180deg,#fff,#fbfff5);border-radius:12px;box-shadow:var(--shadow);min-width:260px">
+          <h3>Office</h3>
+          <p class="muted small">sankari Agro Park, salemDistrict<br/>Phone: +91 9080664311</p>
+          <h4 style="margin-top:1rem">Subscribe</h4>
+          <p class="small muted">Get our seasonal planting guide and market updates.</p>
+          <div style="display:flex;gap:.5rem;margin-top:.5rem">
+            <input aria-label="Subscribe email" placeholder="ajaydharsan2005@gmail.com" style="flex:1;padding:.5rem;border-radius:8px;border:1px solid #e6eee0">
+            <button onclick="alert('Subscribe demo')">Join</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem">
+        <div>© <strong>GreenField Agri</strong> — Sustainable farming solutions</div>
+        <div class="muted small">Built with care • Accessibility friendly • Mobile-ready</div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Small JS: smooth scrolling for internal links (nice UX)
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
+      });
+    });
+  </script>
+</body>
+</html>
